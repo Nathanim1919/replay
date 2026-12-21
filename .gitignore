@@ -1,10 +1,11 @@
 sessions.db
 blobs/
 bin/
-config.bat
 node_modules
 *.replay
 /replay
 /server
 .env*.local
 *.env
+
+.env
